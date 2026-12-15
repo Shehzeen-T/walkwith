@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════
-   SPATIAL AUDIO ENGINE — Saartheye ML
+   SPATIAL AUDIO ENGINE — WalkWithMe ML
    ═══════════════════════════════════════════════════════════ */
 
 let audioCtx = null

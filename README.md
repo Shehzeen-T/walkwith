@@ -1,4 +1,4 @@
-# Saartheye
+# WalkWithMe
 
 A browser prototype exploring local object detection and spoken object/direction cues and optional tones for blind and low-vision users. It is not a safety device, a mobility aid validated for independent use, or a replacement for a cane. It has not been tested with blind users.
 

@@ -11,7 +11,7 @@ for(const file of files)hash.update(await readFile(file));
 const version=hash.digest('hex').slice(0,12);
 const assets=files.map(f=>`/${f.slice(5)}`);
 await writeFile('dist/sw.js',`/* Built from all production files. Cache contains no camera frames. */
-const CACHE='saartheye-${version}';
+const CACHE='walkwithme-${version}';
 const ASSETS=${JSON.stringify(assets)};
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
@@ -19,7 +19,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
   await self.skipWaiting();
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
-  for(const key of await caches.keys())if(key.startsWith('saartheye-')&&key!==CACHE)await caches.delete(key);
+  for(const key of await caches.keys())if(key.startsWith('walkwithme-')&&key!==CACHE)await caches.delete(key);
   await self.clients.claim();
 })()));
 self.addEventListener('fetch',event=>{

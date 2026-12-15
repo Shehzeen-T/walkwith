@@ -141,8 +141,8 @@ export default function VisionHUD({ audioEnabled, audioMessage, contextMode, set
     await speech.current.test();
   };
   const testSpeech=async()=>{setHazardTone(false);await speech.current.test();};
-  return <section className="vision-shell" aria-label="Saartheye prototype camera demo">
-    <header className="vision-header"><button onClick={onStopDemo}>STOP DEMO ✕</button><div><b>SAARTHEYE</b><p>Local inference {backend&&`· ${backend}`}</p></div></header>
+  return <section className="vision-shell" aria-label="WalkWithMe prototype camera demo">
+    <header className="vision-header"><button onClick={onStopDemo}>STOP DEMO ✕</button><div><b>WALKWITHME</b><p>Local inference {backend&&`· ${backend}`}</p></div></header>
     <p className="vision-caution">Experimental prototype. Not a safety device or a replacement for a cane. Use only in a supervised, clear indoor space.</p>
       <div className="vision-modes" aria-label="Alert mode">{['OUTDOOR','SOCIAL','STRESS TEST'].map(m=><button key={m} aria-pressed={contextMode===m} onClick={()=>setContextMode(m)}>{m}</button>)}</div>
     <div className="vision-pan" aria-label={`Cue direction: ${pan<-.2?'left':pan>.2?'right':'center'}`}><span>L</span><div><i style={{left:`${((pan+1)/2)*92}%`}} /></div><span>R</span></div>
